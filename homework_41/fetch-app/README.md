@@ -1,8 +1,8 @@
 # Todos
 
-Простий React-додаток на Vite для завантаження та відображення списку задач з API.
+A simple React app on Vite for fetching and displaying a list of tasks from an API.
 
-## Запуск
+## Run
 
 ```bash
 npm install
