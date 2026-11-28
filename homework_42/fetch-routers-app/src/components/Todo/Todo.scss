@@ -1,0 +1,33 @@
+.todo {
+    padding: 14px 16px;
+    border: 1px solid cyan;
+    border-radius: 8px;
+    background-color: white;
+    color: #1f2328;
+
+    &__title {
+        margin: 0 0 6px;
+        font-size: 18px;
+    }
+
+    &__finished {
+        display: inline-block;
+        margin-bottom: 6px;
+        padding: 2px 8px;
+        border-radius: 10px;
+        font-size: 12px;
+        background-color: forestgreen;
+        color: chartreuse;
+    }
+
+    &__creation-day {
+        margin: 0;
+        font-size: 14px;
+        color: #57606a;
+    }
+
+    &:hover {
+        transform: scale(1.1);
+        transition: 0.2s ease-in-out;
+    }
+}
