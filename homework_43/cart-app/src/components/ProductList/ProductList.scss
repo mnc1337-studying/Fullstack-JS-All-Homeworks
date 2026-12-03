@@ -1,0 +1,70 @@
+$color-text: #1f2937;
+$color-muted: #6b7280;
+$color-border: #e5e7eb;
+$color-primary: #2563eb;
+$color-primary-hover: #1d4ed8;
+$color-added: #16a34a;
+$color-added-hover: #15803d;
+
+.products {
+    padding: 16px 20px;
+    background: #fff;
+    color: $color-text;
+    border: 1px solid $color-border;
+    border-radius: 10px;
+
+    &__title {
+        margin: 0 0 12px;
+        font-size: 20px;
+    }
+
+    &__list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 0;
+        border-bottom: 1px solid $color-border;
+
+        &:last-child {
+            border-bottom: none;
+        }
+    }
+
+    &__name {
+        flex: 1;
+        font-weight: 600;
+    }
+
+    &__price {
+        color: $color-muted;
+    }
+
+    &__button {
+        padding: 8px 14px;
+        background: $color-primary;
+        color: #fff;
+        font-size: 14px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.2s;
+
+        &:hover {
+            background: $color-primary-hover;
+        }
+
+        &--added {
+            background: $color-added;
+
+            &:hover {
+                background: $color-added-hover;
+            }
+        }
+    }
+}
