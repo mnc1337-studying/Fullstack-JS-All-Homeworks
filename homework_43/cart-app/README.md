@@ -1,16 +1,31 @@
-# React + Vite
+# React Shopping Cart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React shopping cart application built to practice global state management using the **React Context**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Product List:** Browse available items and add them to the cart (with visual state updates when an item is already added).
+- **Cart Counter:** Displays the current count of items in the cart.
+- **Cart List & Total:** Lists added items and automatically calculates the total price.
+- **Unique Item IDs:** Uses the built-in browser `crypto.randomUUID()` method to assign unique keys to cart entries.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** (Context, `useState`, `useContext`)
+- **Vite**
+- **SCSS** & **classnames**
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── components/
+│   ├── CartCounter/      # Displays total number of items in the cart
+│   ├── CartList/         # Renders added items and total price
+│   └── ProductList/      # Displays products and "Add to cart" actions
+├── contexts/
+│   └── CartContext/
+│       ├── CartContext.js
+│       └── CartProvider.jsx
+├── App.jsx
+└── main.jsx
