@@ -1,16 +1,26 @@
-# React + Vite
+# Sign-in form (basic)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A learning project built with React + Vite. A simple sign-in form in a single `App` component. Fields are connected with `register` from react-hook-form and validated by a Zod schema.
 
-Currently, two official plugins are available:
+The app runs at http://localhost:5173. Production build: `npm run build`. Linting: `npm run lint`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## How it works
 
-## React Compiler
+`App` creates the form with `useForm`, connects the Zod schema via `zodResolver`, and registers both fields with `register`. Validation errors appear in red under the corresponding field.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+After a successful submit, the fields are cleared with `reset`, and a green message appears below the form for 2 seconds. The timer is handled in `useEffect`.
 
-## Expanding the ESLint configuration
+Native browser validation is disabled (`noValidate`), so error messages come from the Zod schema.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Validation rules: the email must be valid, and the password must be 3 to 8 characters long.
+
+Styles are simple and set inline with the `style` attribute.
+
+## Structure
+
+```
+src/
+  App.jsx
+  main.jsx
+  index.css
+```
