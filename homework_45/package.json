@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "sass": "^1.108.2"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.12",
+    "react-hook-form": "^7.93.0",
+    "zod": "^4.6.7"
+  }
+}
