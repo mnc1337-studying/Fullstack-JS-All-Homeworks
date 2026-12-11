@@ -1,0 +1,14 @@
+.link {
+    display: inline-block;
+    text-decoration: none;
+    color: cyan;
+    margin: 14px 0;
+    border: 1px dashed cyan;
+    border-radius: 10px;
+    padding: 8px;
+    transition: transform 0.25s ease-in-out;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+}

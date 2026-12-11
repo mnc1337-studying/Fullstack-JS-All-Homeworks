@@ -1,0 +1,25 @@
+.todo-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.todo {
+    list-style: none;
+    margin: 4px;
+    border: 2px dashed lightgreen;
+    border-radius: 10px;
+    padding: 20px;
+
+    &.finished span {
+        color: green;
+    }
+
+    &.not-finished {
+        border: 2px dashed pink;
+        & span {
+            color: red;
+        }
+    }
+}
