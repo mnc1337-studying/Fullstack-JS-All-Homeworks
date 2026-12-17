@@ -1,0 +1,35 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 60vh;
+    text-align: center;
+}
+
+.code {
+    margin: 0;
+    font-size: 6rem;
+    line-height: 1;
+    color: #4c8dff;
+}
+
+.text {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.link {
+    margin-top: 12px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    background: #0b57d0;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+
+    &:hover {
+        filter: brightness(1.15);
+    }
+}
