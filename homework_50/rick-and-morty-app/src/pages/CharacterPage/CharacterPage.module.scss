@@ -1,0 +1,27 @@
+.page {
+    max-width: 360px;
+    margin: 0 auto;
+}
+
+.details {
+    margin-top: 16px;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    text-align: center;
+
+    img {
+        width: 100%;
+        border-radius: 8px;
+    }
+
+    h1 {
+        margin: 12px 0;
+    }
+
+    p {
+        margin: 4px 0;
+        color: var(--muted);
+    }
+}
