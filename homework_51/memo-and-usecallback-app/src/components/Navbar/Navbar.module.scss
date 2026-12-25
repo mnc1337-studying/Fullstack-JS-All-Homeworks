@@ -1,0 +1,28 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+
+.link {
+  padding: 6px 20px;
+  border-radius: 10px;
+  font-weight: var(--fw-bold);
+  color: var(--muted);
+  text-decoration: none;
+
+  &:not(.active):hover {
+    color: var(--text);
+  }
+}
+
+.active {
+  color: var(--bg);
+  background: var(--accent);
+}

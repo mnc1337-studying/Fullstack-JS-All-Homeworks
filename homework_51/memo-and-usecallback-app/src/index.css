@@ -1,0 +1,53 @@
+:root {
+  color-scheme: dark;
+  --bg: #14122b;
+  --panel: #1e1b3f;
+  --line: #353065;
+  --text: #f1efff;
+  --muted: #a9a4d0;
+  --accent: #8b7bff;
+  --hot: #ff5c9a;
+  --signal: #ffc857;
+  --fw-bold: 700;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Courier New", Courier, monospace;
+  color: var(--text);
+  background: var(--bg);
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+
+button,
+select {
+  cursor: pointer;
+}
+
+button:hover,
+select:hover,
+input:focus {
+  border-color: var(--accent);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
+}
