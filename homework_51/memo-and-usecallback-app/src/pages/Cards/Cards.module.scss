@@ -17,6 +17,12 @@
   gap: 12px;
   align-items: center;
   margin-bottom: 20px;
+
+  input {
+    flex: 1;
+    min-width: 280px;
+    max-width: 360px;
+  }
 }
 
 .cards {
